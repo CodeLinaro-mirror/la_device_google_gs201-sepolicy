@@ -13,5 +13,4 @@ allow dumpstate modem_efs_file:dir r_dir_perms;
 allow dumpstate modem_userdata_file:dir r_dir_perms;
 allow dumpstate modem_img_file:dir r_dir_perms;
 allow dumpstate fuse:dir search;
-
-dontaudit dumpstate vendor_dmabuf_debugfs:file r_file_perms;
+allow dumpstate rlsservice:binder call;
